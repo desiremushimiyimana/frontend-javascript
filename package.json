@@ -1,0 +1,15 @@
+{
+  "name": "0x04-TypeScript",
+  "version": "1.0.0",
+  "description": "Solutions for ALX 0x04-TypeScript tasks 0-11 (task_0..task_5)",
+  "scripts": {
+    "build": "webpack --config webpack.config.js",
+    "start": "webpack --config webpack.config.js --watch"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.5",
+    "ts-loader": "^9.4.2",
+    "webpack": "^5.88.2",
+    "webpack-cli": "^5.1.4"
+  }
+}
